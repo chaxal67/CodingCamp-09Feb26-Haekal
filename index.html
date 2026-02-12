@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCompany - Home & Profile</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { dark: '#0f172a', primary: '#3b82f6', light: '#f8fafc' }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-light text-slate-700 font-sans flex flex-col min-h-screen">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="flex items-center gap-2 text-brand-dark font-bold text-xl">
+                    <svg class="w-8 h-8 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                    </svg>
+                    MyCompany
+                </a>
+                <div class="flex space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-brand-primary font-medium transition-colors">Home</a>
+                    <a href="#profile" class="text-slate-600 hover:text-brand-primary font-medium transition-colors">Our Profile</a>
+                    <a href="#message-us" class="text-slate-600 hover:text-brand-primary font-medium transition-colors">Message Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. SECTION: HOME / HERO -->
+    <section id="home" class="mt-16 pt-20 pb-16 bg-gradient-to-b from-blue-50 to-white text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <!-- Fitur Welcoming Speech "Hi Name" -->
+            <h1 id="welcome-text" class="text-4xl md:text-5xl font-extrabold text-brand-dark mb-4 leading-tight">
+                Selamat Datang di MyCompany
+            </h1>
+            <p class="text-lg text-slate-500 mb-10 max-w-2xl mx-auto">
+                Solusi digital terbaik untuk bisnis Anda.
+            </p>
+
+            <!-- Widget Set Name -->
+            <div class="bg-white p-6 rounded-2xl shadow-xl max-w-md mx-auto border border-slate-100">
+                <h3 class="text-left text-brand-dark font-semibold mb-3">Atur Nama Panggilan</h3>
+                <div class="flex gap-2">
+                    <input type="text" id="nickname-input" placeholder="Masukkan nama Anda..." 
+                        class="flex-1 px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-primary outline-none">
+                    <button id="set-name-btn" class="bg-brand-dark text-white px-6 py-2 rounded-lg hover:bg-brand-primary transition-all font-medium">
+                        Set Name
+                    </button>
+                </div>
+                <p class="text-xs text-slate-400 text-left mt-2">*Teks di atas akan berubah.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SECTION: OUR PROFILE  -->
+    <section id="profile" class="w-full">
+        
+        <!-- A. Photo Banner -->
+        <div class="relative w-full h-80 md:h-[500px] overflow-hidden group">
+            <img src="https://picsum.photos/seed/office/1920/1080" alt="Company Banner" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/90 to-brand-dark/30 flex items-center justify-center">
+                <div class="text-center text-white p-6">
+                    <h2 class="text-4xl md:text-6xl font-bold mb-4 tracking-tight">Tentang Perusahaan Kami</h2>
+                    <p class="text-lg md:text-xl text-slate-200 max-w-2xl mx-auto">Membangun masa depan digital dengan inovasi dan integritas.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- B. About The Company -->
+        <div class="py-20 px-4 max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-24 h-24 bg-brand-primary/20 rounded-full z-0"></div>
+                        <img src="https://picsum.photos/seed/teamwork/600/400" alt="Team" class="relative z-10 rounded-2xl shadow-2xl w-full">
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-bold text-brand-dark mb-6">Who We Are</h3>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        MyCompany adalah pemimpin dalam solusi transformasi digital. Kami berdedikasi untuk membantu bisnis dari berbagai skala untuk beradaptasi dengan perubahan teknologi yang cepat.
+                    </p>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Dengan tim ahli yang tersebar di Jakarta, Bandung, dan Surabaya, kami menawarkan layanan holistik mulai dari pengembangan web, analisis data, hingga strategi pemasaran digital.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- C. Vision and Mission -->
+        <div class="py-20 px-4 bg-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-3xl font-bold text-brand-dark">Visi & Misi</h3>
+                    <div class="w-20 h-1 bg-brand-primary mx-auto mt-4 rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Vision Card -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
+                        <div class="relative z-10">
+                            <h4 class="text-2xl font-bold text-brand-primary mb-4 flex items-center gap-3">
+                                <span class="bg-brand-primary text-white p-2 rounded-lg">👁️</span> Visi
+                            </h4>
+                            <p class="text-slate-600 leading-relaxed italic">
+                                "Menjadi mitra terdepan dalam ekosistem digital global pada tahun 2030, memberdayakan bisnis untuk tumbuh secara berkelanjutan."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Mission Card -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
+                        <div class="relative z-10">
+                            <h4 class="text-2xl font-bold text-brand-primary mb-4 flex items-center gap-3">
+                                <span class="bg-brand-primary text-white p-2 rounded-lg">🚀</span> Misi
+                            </h4>
+                            <ul class="space-y-3 text-slate-600">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-primary font-bold mt-1">1.</span>
+                                    Menyediakan layanan TI berkualitas tinggi.
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-primary font-bold mt-1">2.</span>
+                                    Menciptakan lingkungan kerja yang inklusif.
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-brand-primary font-bold mt-1">3.</span>
+                                    Berkontribusi positif pada masyarakat.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECTION: MESSAGE US -->
+    <section id="message-us" class="py-20 px-4 bg-brand-light">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+                <!-- Info -->
+                <div class="p-10 bg-brand-dark text-white">
+                    <h3 class="text-2xl font-bold mb-4">Hubungi Kami</h3>
+                    <div class="space-y-4 text-slate-300 text-sm">
+                        <div class="info-icon">📞</div>
+                        <div>
+                            <strong>Telepon</strong><br>
+                            +6212994
+                        </div>
+                        <div class="info-icon">📧</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            muhfasf@gmail.com
+                        </div>
+                       <div class="info-icon">👤</div>
+                        <div>
+                            <strong>Manager</strong><br>
+                            HAEKAL
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Form -->
+                <div class="p-10">
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Nama Lengkap</label>
+                            <input type="text" id="form-name" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-brand-primary outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Email</label>
+                            <input type="email" id="form-email" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-brand-primary outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Pesan</label>
+                            <textarea id="form-message" rows="3" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-brand-primary outline-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-primary text-white py-2 rounded-lg font-bold hover:bg-blue-600 transition">
+                            Kirim Pesan
+                        </button>
+                    </form>
+
+                    <!-- Hasil Submit -->
+                    <div id="form-result" class="hidden mt-6 p-4 bg-green-50 border border-green-200 rounded-lg text-green-800 animate-fade-in">
+                        <h4 class="font-bold mb-2">✅ Data Berhasil Diterima:</h4>
+                        <p id="result-name" class="text-sm"></p>
+                        <p id="result-email" class="text-sm"></p>
+                        <p id="result-message" class="text-sm whitespace-pre-line"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-dark text-white py-6 text-center text-sm">
+        <p>&copy; 2026 MyCompany Inc.</p>
+    </footer>
+
+    <!-- Container Toast -->
+    <div id="toast-container"></div>
+
+    <!-- Link JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
